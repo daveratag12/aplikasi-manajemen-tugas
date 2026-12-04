@@ -1,45 +1,57 @@
-# Student Task Management
+# Aplikasi Manajemen Tugas
 
-## 1. Deskripsi Aplikasi
-Student Task Management merupakan aplikasi desktop sederhana yang dibuat untuk membantu mahasiswa mengelola tugas dan mata kuliah.
+Aplikasi desktop sederhana untuk membantu pengguna mengelola tugas perkuliahan menggunakan Python, Tkinter, dan MySQL.
 
-Aplikasi ini dibuat menggunakan bahasa pemrograman Python dengan antarmuka Tkinter dan database SQLite.
+## Fitur Aplikasi
+- Login dan Register pengguna
+- Menambahkan tugas (Create)
+- Melihat daftar tugas (Read)
+- Mengubah data tugas (Update)
+- Menghapus tugas (Delete)
+- Mengelola mata kuliah
+- Dashboard untuk melihat ringkasan tugas
 
-## 2. Fitur Aplikasi
-- Login pengguna
-- Registrasi pengguna
-- Dashboard
-- Mengelola data mata kuliah
-- Mengelola data tugas
-- Menambah data (Create)
-- Melihat data (Read)
-- Mengubah data (Update)
-- Menghapus data (Delete)
-
-## 3. Teknologi yang Digunakan
+## Teknologi yang Digunakan
 - Python
 - Tkinter
-- SQLite
+- MySQL
 - GitHub
 
-## 4. Struktur Folder
-- `config/` – Konfigurasi database
-- `database/` – File database
-- `ui/` – Tampilan aplikasi
-- `main.py` – Program utama
-- `requirements.txt` – Daftar kebutuhan aplikasi
+## Struktur Folder
+```text
+aplikasi-manajemen-tugas/
+├── config/
+├── database/
+├── ui/
+├── main.py
+├── requirements.txt
+└── README.md
+```
 
-## 5. Cara Menjalankan Aplikasi
-1. Pastikan Python sudah terinstal.
-2. Buka folder aplikasi melalui terminal.
-3. Instal kebutuhan aplikasi dengan perintah:
+## Cara Menjalankan Aplikasi
 
-   `pip install -r requirements.txt`
+1. Install Python di komputer.
+2. Install MySQL.
+3. Buat database dengan mengimpor file `database/student_task_management.sql`.
+4. Sesuaikan konfigurasi koneksi database pada `config/database.py`.
+5. Install library yang dibutuhkan:
 
-4. Jalankan aplikasi:
+```bash
+pip install -r requirements.txt
+```
 
-   `python main.py`
+6. Jalankan aplikasi:
 
-## 6. Repository
-Source code aplikasi tersedia di GitHub:
-https://github.com/daveratag12/Student-Task-Management
+```bash
+python main.py
+```
+
+## Repository GitHub
+
+Source code aplikasi dapat dilihat melalui tautan berikut:
+
+https://github.com/daveratq12/aplikasi-manajemen-tugas
+
+## Keterangan
+
+Aplikasi ini dibuat sebagai tugas pembelajaran mata kuliah Rekayasa Perangkat Lunak.
